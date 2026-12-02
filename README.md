@@ -42,7 +42,6 @@ An Android app that helps university students organize coursework and collaborat
 - Shared task visibility in the study group view
 - Final UML domain model
 
-## Setup
-1. Clone the repo and open it in Android Studio
-2. Create your own Firebase project and add your `google-services.json` to `app/`
-3. Run on an emulator or device
+## Source code
+
+The source code is in a private repository. I'm happy to share access on request: menjurasteve@gmail.com
